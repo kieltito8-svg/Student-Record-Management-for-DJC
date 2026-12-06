@@ -1,0 +1,50 @@
+===== STUDENT RECORD =====
+Student ID: 1369201
+Full Name: Juan Dela Cruz
+Program: BSIS
+Section: 5
+Overall GWA: 0
+
+Total Subjects: 0
+===== STUDENT RECORD =====
+Student ID: 1369202
+Full Name: Maria Santos
+Program: BSIT
+Section: 3
+Overall GWA: 0
+
+Total Subjects: 0
+===== STUDENT RECORD =====
+Student ID: 25050477
+Full Name: Paul Vincent 
+Program: TVL
+Section: 7
+Overall GWA: 0
+
+Total Subjects: 2
+Subject Name: TLE
+Subject Code: GE102
+Units: 3
+Grade: 99
+Remarks: Passed
+
+Subject Name: COOKERY
+Subject Code: HE101
+Units: 3
+Grade: 94
+Remarks: Passed
+
+===== STUDENT RECORD =====
+Student ID: 2547283
+Full Name: John Lui Zafra
+Program: Abm
+Section: 7
+Overall GWA: 0
+
+Total Subjects: 1
+Subject Name: DS
+Subject Code: ITE103
+Units: 3
+Grade: 1.75
+Remarks: Failed
+
